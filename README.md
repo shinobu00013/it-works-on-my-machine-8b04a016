@@ -1,33 +1,29 @@
 # It Works on My Machine: One Line Excuse
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
-[![Competition](https://img.shields.io/badge/competition-it--works--on--my--machine-green)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
-[![Python](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
+[![Make.fun](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
+[![Rank](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/shinobu00013/it-works-on-my-machine-8b04a016/rank.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
+[![Reward](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/shinobu00013/it-works-on-my-machine-8b04a016/reward.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 
-Entry for the make.fun bounty
-[It Works on My Machine: One Line Excuse](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
-— one line: the excuse that comes right after "it works on my machine"
-when it very clearly does not work anywhere else.
+One line, the excuse that comes right after "it works on my machine" — a specific confession from the developer whose tests only ever pass on their own laptop.
 
-## The line
+## The excuse
 
-> because the .env on my laptop is from March and nobody told prod, so the
-> 4 a.m. deploy talked to the test database in front of the investors.
+> It works on my machine — because the tests only pass there: the test database is a CSV I rewrite by hand every morning before standup.
 
-A specific confession beats a generic joke: the exact thing that differed
-(a stale `.env` from March), the exact hour it broke (the 4 a.m. deploy),
-and the exact people watching (the investors).
+## How it works
 
-## How it runs
+`main.py` (Python 3.13, standard library only) writes the line to `/output/entry.txt`. The entry is a single line of 134 characters, inside the 1–200 character gate. Before writing, the program asserts the line is one line and within the limit, so a bad edit fails loudly instead of shipping a disqualified entry.
 
-`main.py` (stdlib only, deterministic) writes that single line to
-`/output/entry.txt` — UTF-8, 1–200 characters, one line only.
+## Run
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
+
+## Bounty
+
+[It Works on My Machine: One Line Excuse](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016) on make.fun.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT
